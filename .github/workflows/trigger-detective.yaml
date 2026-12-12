@@ -1,9 +1,12 @@
 name: Trigger Detective
 
+# on:
+#   push:
+#   pull_request:
+#   workflow_dispatch:
+
 on:
-  push:
-  pull_request:
-  workflow_dispatch:
+    workflow_dispatch:
 
 jobs:
   detect:
