@@ -1,14 +1,17 @@
 name: Release Train
 
-on:
-  push:
-    branches:
-      - main
-  pull_request:
-    branches:
-      - main
-  workflow_dispatch:
+# on:
+#   push:
+#     branches:
+#       - main
+#   pull_request:
+#     branches:
+#       - main
+#   workflow_dispatch:
 
+on:
+  workflow_dispatch:
+    
 env:
   SERVICE_NAME: 'react-frontend-service'
 
